@@ -2,7 +2,7 @@
   "product_id": "prod-check-order_id",
   "client_name": "check-client_name",
   "signoff": "check-client_name Support",
-  "created_at": "2026-12-19T17:37:28.837Z",
+  "created_at": "2026-12-19T17:37:41.501Z",
   "learned": {},
   "defaults_marked": [
     {
@@ -30,12 +30,12 @@
     },
     {
       "key": "approval_limit_cents",
-      "value": 25000,
+      "value": 15000,
       "source": "published default"
     },
     {
       "key": "holiday_live",
-      "value": false,
+      "value": true,
       "source": "published default"
     },
     {
@@ -105,8 +105,8 @@
       "R11",
       "R12"
     ],
-    "approval_limit_cents": 25000,
-    "holiday_live": false,
+    "approval_limit_cents": 15000,
+    "holiday_live": true,
     "label_fee_cents": 800,
     "refund_window_days": 30,
     "holiday_refund_window_days": 45,
@@ -136,5 +136,5 @@
   "answered": 0,
   "research": [],
   "tools": [],
-  "change": null
+  "change": "check-request_text"
 }
